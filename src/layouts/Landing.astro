@@ -1,5 +1,8 @@
 ---
 import BaseHead from '../components/BaseHead.astro'
+import Hero from '../components/Hero.astro'
+import Pricing from '../components/Pricing.astro'
+const { title } = Astro.props
 ---
 
 <html lang="en">
@@ -8,11 +11,24 @@ import BaseHead from '../components/BaseHead.astro'
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>{title}</title>
 	</head>
-	<body>
-		<BaseHead />
-		<slot />
+	<body><!--Main layout-->
+		<!--Main Navigation-->
+			<BaseHead />
+		<!--Main Navigation-->
+
+		<!--Main layout-->
+		<main class="container mx-auto">
+  		<Hero />
+  		<Pricing />
+  		<slot />
+		</main>
+		<!--Main layout-->
+
+		<!--Footer-->
+		<footer></footer>
+		<!--Footer-->
 	</body>
 </html>
 
