@@ -14,6 +14,7 @@ export const ui = {
     "nav.tariffs": "Tariffs",
     "nav.contacts": "Contacts",
     "nav.free": "Free Examples",
+    "hero.search.placeholder": "Search company",
   },
   ru: {
     "nav.signin": "Вход",
@@ -23,5 +24,6 @@ export const ui = {
     "nav.tariffs": "Тарифы",
     "nav.contacts": "Контакты",
     "nav.free": "Бесплатные Примеры Парсинга",
+    "hero.search.placeholder": "Поиск компании",
   },
 };

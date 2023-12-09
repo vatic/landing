@@ -1,8 +1,5 @@
 ---
 import BaseHead from '../components/BaseHead.astro'
-import Hero from '../components/Hero.astro'
-import Pricing from '../components/Pricing.astro'
-import ContactUs from '../components/ContactUs.astro'
 import Footer from '../components/Footer.astro'
 const { title } = Astro.props
 ---
@@ -22,19 +19,14 @@ const { title } = Astro.props
 
 		<!--Main layout-->
 		<main class="container mx-auto">
-  		<Hero />
-  		<Pricing />
-			<label for="input-label" class="block text-sm font-medium mb-2 dark:text-white">Email</label>
-			<input type="email" id="input-label" class="py-3 px-4 block w-full border-gray-200 rounded-lg text-sm focus:border-blue-500 disabled:opacity-50 disabled:pointer-events-none dark:bg-slate-900 dark:border-gray-700 dark:text-gray-400 dark:focus:ring-gray-600" placeholder="you@site.com">
-  		<ContactUs />
   		<slot />
 		</main>
 		<!--Main layout-->
 
-		<hr class="border-gray-200 dark:border-white">
-
 		<!--Footer-->
-		<footer><Footer /></footer>
+		<footer>
+			<Footer />
+		</footer>
 		<!--Footer-->
 	</body>
 </html>
