@@ -18,7 +18,7 @@ const { data } = Astro.props
 
   <!-- Grid -->
   <div class="mt-12 relative before:absolute before:inset-0 before:-z-[1] before:bg-[radial-gradient(closest-side,#cbd5e1,transparent)] dark:before:bg-[radial-gradient(closest-side,#334155,transparent)]">
-    <div class="grid gap-px sm:grid-cols-2 lg:grid-cols-4 lg:items-center">
+    <div class="grid gap-px sm:grid-cols-2 lg:grid-cols-5 lg:items-center">
       <!-- Card -->
       <PriceCard data={data.card.free}/>
       <!-- End Card -->
@@ -28,11 +28,15 @@ const { data } = Astro.props
       <!-- End Card -->
 
       <!-- Card -->
-      <PriceCard data={data.card.start}/>
+      <PriceCard data={data.card.business}/>
       <!-- End Card -->
 
       <!-- Card -->
-      <PriceCard data={data.card.start}/>
+      <PriceCard data={data.card.enterprise}/>
+      <!-- End Card -->
+
+      <!-- Card -->
+      <PriceCard data={data.card.year}/>
       <!-- End Card -->
 
     </div>

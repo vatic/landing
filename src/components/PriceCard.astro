@@ -15,17 +15,13 @@ const { data } = Astro.props
   </div>
 
   <div class="bg-white flex justify-center lg:mt-px pt-7 px-8 dark:bg-slate-900">
-    <ul class="space-y-2.5 text-center text-sm">
+    <ul class="space-y-2.5 text-center text-xs">
       <li class="text-gray-800 dark:text-gray-400">
-        {data.dataAccessSubscribtion}
+        {data.changeDataSub}
       </li>
 
       <li class="text-gray-800 dark:text-gray-400">
-        Plan features
-      </li>
-
-      <li class="text-gray-800 dark:text-gray-400">
-        Product support
+        {data.download}
       </li>
     </ul>
   </div>
