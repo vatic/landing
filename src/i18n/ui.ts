@@ -7,6 +7,7 @@ export const defaultlang = "ru";
 
 export const ui = {
   en: {
+    "nav.brand": "Orgdb.ru",
     "nav.lk": "My account",
     "nav.signin": "SignIn",
     "nav.signup": "SignUp",
@@ -41,6 +42,7 @@ export const ui = {
     },
   },
   ru: {
+    "nav.brand": "Orgdb.ru",
     "nav.lk": "Личный кабинет",
     "nav.signin": "Вход",
     "nav.signup": "Регистрация",
