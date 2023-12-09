@@ -1,0 +1,35 @@
+---
+import RoundedButton from './ui/RoundedButton.astro'
+const { data } = Astro.props
+---
+<!-- Card -->
+<div class="flex flex-col h-full text-center">
+  <div class="bg-white pt-8 pb-5 px-8 dark:bg-slate-900">
+    <h4 class="font-medium text-lg text-gray-800 dark:text-gray-200">{data.title}</h4>
+  </div>
+
+  <div class="h-full bg-white lg:mt-px lg:py-5 px-8 dark:bg-slate-900">
+    <span class="mt-7 font-bold text-3xl text-gray-800 dark:text-gray-200">
+      {data.price}
+    </span>
+  </div>
+
+  <div class="bg-white flex justify-center lg:mt-px pt-7 px-8 dark:bg-slate-900">
+    <ul class="space-y-2.5 text-center text-sm">
+      <li class="text-gray-800 dark:text-gray-400">
+        {data.dataAccessSubscribtion}
+      </li>
+
+      <li class="text-gray-800 dark:text-gray-400">
+        Plan features
+      </li>
+
+      <li class="text-gray-800 dark:text-gray-400">
+        Product support
+      </li>
+    </ul>
+  </div>
+
+  <RoundedButton />
+</div>
+<!-- End Card -->
