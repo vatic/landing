@@ -29,9 +29,9 @@ export const ui = {
     "pricing.ui.comparision": "View pricing comparision",
     "pricing.ui.signup": "Choose",
     "pricing.fl.card.free": {
-      "title": "Free",
-      "price": "Free",  
-      "dataAccessSubscription": "No",
+      title: "Free",
+      price: "Free",  
+      dataAccessSubscription: "No",
     },
     "pricing.ul.card.free": {
       title: "Free",

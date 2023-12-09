@@ -1,11 +1,7 @@
-import { useTranslations } from '../i18n/utils'
-
-const t = useTranslations('ru');
-
 export const priceData = {
   fl: {
-    header: t('pricing.fl.header'),
-    subheader: t('pricing.fl.subheader'),
+    header: 'Тарифы для физических лиц',
+    subheader: 'Оплата картой в Личном кабинете, предоставляется кассовый чек.',
     card: {
       free: {
         title: 'Бесплатно',
@@ -40,8 +36,8 @@ export const priceData = {
     },
   },
   ul: {
-    header: t('pricing.ul.header'),
-    subheader: t('pricing.ul.subheader'),
+    header: 'Тарифы для юридических лиц',
+    subheader: 'Оплата по выставленному счету в Личном кабинете, предоставляются бухгалтерские документы.',
     card: {
       free: {
         title: 'Бесплатно',
